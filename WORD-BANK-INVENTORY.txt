@@ -1,0 +1,29 @@
+IMPOSTER WORD BANK INVENTORY
+
+Animals: 300 pairs
+Food: 300 pairs
+Sports: 300 pairs
+Technology: 300 pairs
+Movies: 300 pairs
+Countries: 300 pairs
+Vehicles: 300 pairs
+Nature: 300 pairs
+School: 300 pairs
+Professions: 300 pairs
+Fruits: 300 pairs
+Vegetables: 300 pairs
+Music: 300 pairs
+Clothing: 300 pairs
+Household: 300 pairs
+Ocean: 300 pairs
+Space: 300 pairs
+Games: 300 pairs
+Drinks: 300 pairs
+Weather: 300 pairs
+Insects: 300 pairs
+Buildings: 300 pairs
+Electronics: 300 pairs
+Kitchen: 300 pairs
+Superheroes: 300 pairs
+
+TOTAL: 25 categories × 300 pairs = 7,500 related word pairs.

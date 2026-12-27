@@ -1,0 +1,9 @@
+{
+  "name": "Imposter Offline Party Game",
+  "short_name": "Imposter",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#101426",
+  "theme_color": "#111426",
+  "description": "Offline pass-and-play imposter word game"
+}

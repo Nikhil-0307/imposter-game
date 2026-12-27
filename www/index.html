@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#111426">
+<title>IMPOSTER — Offline Party Game</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="app">
+  <header><div class="logo">🕵️</div><h1>IMPOSTER</h1><p class="tagline">One word. One secret. Find the imposter.</p><span class="offline">● OFFLINE GAME</span></header>
+
+  <section id="setup" class="panel">
+    <h2>Set up your game</h2>
+    <label>Number of players <span>3–15</span></label>
+    <input id="playerCount" type="number" min="3" max="15" value="5">
+    <label>Number of imposters <span>1–14</span></label>
+    <input id="imposterCount" type="number" min="1" max="14" value="1">
+    <label>Category</label>
+    <select id="category"></select>
+    <label>Player names <small>(optional — one per line, in player order)</small></label>
+    <textarea id="names" rows="3" placeholder="Nikhil&#10;Player 2&#10;Player 3"></textarea>
+    <button id="startBtn" class="primary">START GAME</button>
+    <p class="hint">Pass one phone around. Each player privately views their word.</p>
+  </section>
+
+  <section id="reveal" class="panel hidden">
+    <div class="step" id="revealStep">PLAYER 1 OF 5</div>
+    <h2 id="revealName">Player 1</h2>
+    <p class="hint">Make sure nobody else can see the screen.</p>
+    <button id="showWordBtn" class="primary">HOLD / TAP TO REVEAL WORD</button>
+    <div id="wordCard" class="word-card hidden"><div class="hint">YOUR SECRET WORD</div><div id="secretWord" class="secret-word"></div><div id="roleHint" class="hint"></div></div>
+    <button id="nextPlayerBtn" class="secondary hidden">HIDE WORD — NEXT PLAYER</button>
+  </section>
+
+  <section id="discussion" class="panel hidden">
+    <div class="big-icon">💬</div><h2>Discussion time!</h2>
+    <p>Everyone has seen their secret word. Take turns giving clues without saying the word.</p>
+    <p class="hint">When ready, move to voting. The phone can be passed around for each vote.</p>
+    <button id="voteBtn" class="primary">START VOTING</button>
+  </section>
+
+  <section id="voting" class="panel hidden">
+    <div class="step" id="voteStep">VOTE 1 OF 5</div>
+    <h2 id="voterName">Player 1, choose who you suspect</h2>
+    <p class="hint">Do not vote for yourself. Votes are private until everyone has voted.</p>
+    <div id="voteChoices" class="choices"></div>
+    <button id="submitVoteBtn" class="primary" disabled>SUBMIT VOTE</button>
+  </section>
+
+  <section id="results" class="panel hidden">
+    <div class="big-icon">🏁</div><h2>Round results</h2>
+    <div id="resultSummary"></div>
+    <div id="resultList" class="result-list"></div>
+    <button id="againBtn" class="primary">PLAY AGAIN</button>
+    <button id="newSetupBtn" class="secondary">CHANGE SETTINGS</button>
+  </section>
+  <footer>Offline pass-and-play • No account • No internet required</footer>
+</main>
+<script src="word-bank.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
